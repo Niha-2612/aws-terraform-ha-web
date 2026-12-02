@@ -13,3 +13,4 @@ crash.*.log
 *.tfvars
 *.pem
 .DS_Store
+.terraform/
